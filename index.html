@@ -4,13 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+      body{
+         background-color: #E4E6EB;
+      }
+
+      section{
+         background-color: white;
+      }
+
+      #workInfo{
+         font-size: 20px;
+         height: 470px;
+         width: 100%;
+         align-items: center;
+         display: flex;
+         justify-content: space-between;
+         overflow: hidden;
+       }
+       #workDetails{
+          padding-left: 100px;
+       }
+
+       #mePhoto{
+          background-position: center;
+          height: 500px;
+          padding-right: 50px;
+       }
+       h1 > span{
+          color: #FFB400F2;
+;
+       }
+
+       
+       button {
+          width: 145px;
+          background-color: #FFB400;
+          padding: 16px  32px;
+          border-radius: 10px;
+          border-color: yellow;
+          display: flex;
+          justify-content: space-between;
+       }
+
+       footer{
+         background-color: white;
+         text-align: center;
+         padding-top: 20px;
+         padding-bottom: 20px;
+       }
+    </style>
 </head>
 <body>
 
-   <div id = "workInfo">
+   <section id = "workInfo">
       <div id="workDetails">
          <h1>I’m Rayan Adlrdard <br>
-            Front-end Developer </h1>
+            <span>Front-end</span> Developer </h1>
          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Et, volutpat <br>
             feugiat placerat lobortis. Natoque rutrum semper sed suspendisse <br>
             nunc lectus.</p>
@@ -20,7 +70,7 @@
  
       <img src="Images/Rayan_Photo.png" alt="" id="mePhoto">
       
-   </div>
+   </section>
 
    <div id="myServices">
       <h2>My Services</h2>
@@ -28,40 +78,40 @@
          do amet sint. Velit officia consequat duis enim velit mollit. <br>
          lorem ipsum</p>
       <div id="servicesDetails">
-         <span>
+         <section>
             <img src="Images/webIcon.svg" alt="">
             <p>web development</p>
             <p>blog, e-commerce</p>
-         </span>
+         </section>
 
-         <span>
+         <section>
             <img src="Images/uiuxIcons.svg" alt="">
             <p>uI/uX design</p>
             <p>Mobile app, website design</p>
-         </span>
-         <span>
+         </section>
+         <section>
             <img src="Images/sounddesignIcon.svg" alt="">
             <p>sound design</p>
             <p>Voice Over, Beat Making</p>
-         </span>
-         <span>
+         </section>
+         <section>
             <img src="Images/gameIcon.svg" alt="">
             <p>game design</p>
             <p>Character Design, Props & Objects</p>
-         </span>
-         <span>
+         </section>
+         <section>
             <img src="Images/photographyIcon.svg" alt="">
             <p>photography</p>
             <p>portrait, product photography</p>
-         </span>
-         <span>
+         </section>
+         <section>
             <p>advertising</p>
             <p>Lorem ipsum dolor sit amet, <br>
                consectetur adipiscing elit. Vitae <br>
                nulla diam in ac dictum a urna <br>
                viverra morbi. </p>
             <button>ORDER NOW <img src="Images/orderArrownIcon.svg" alt=""> </button>
-         </span>
+         </section>
       </div>
    </div>
 
@@ -88,8 +138,9 @@
    </div>
 
    <div id="myPersonalData">
-      <div id="formDetails">
-         <h2>Leave us your info</h2>
+      <h2>Leave us your info</h2>
+      <section id="formDetails">
+         
          <form action="">
             <label for="Name">Your Full Name ( Required)</label>
             <br>
@@ -110,35 +161,35 @@
             <br>
             <input type="submit" name="submit" id="submit" value="send message">
          </form>
-      </div>
+      </section>
         
       <div id="contactInfo">
           <h2>Contact information</h2>
-          <div id="addressDetails">
+          <section id="addressDetails">
             <div id="addressIcon">
                <img src="Images/countryIcon.svg" alt="">
             </div>
             <p><span>Country:</span> <span>Bangladesh</span></p>
             <p><span>City:</span> <span>Dhaka</span></p>
             <p><span>Street:</span> <span>35 vhatara, Badda</span></p>
-          </div>
+          </section>
 
-          <div id="contantChannel">
+          <section id="contantChannel">
             <div id="contantIcon">
                <img src="Images/emailIcon.svg" alt="">
             </div>
             <p><span>Email:</span> <span>youremail@gmail.com</span></p>
             <p><span>@yourusername</span> <span>@yourusername</span></p>
             <p><span>Telegram:</span> <span>@yourusername</span></p>
-          </div>
-          <div id="phoneDetails">
+          </section>
+          <section id="phoneDetails">
             <div id="phoneIcon">
                <img src="Images/phoneIcon.svg" alt="">
             </div>
             <p><span>Support services:</span> <span>15369</span></p>
             <p><span>Office:</span> <span>+58 (021)356 587 235</span></p>
             <p><span>Personal:</span> <span>+58 (021)356 587 235</span></p>
-          </div>
+          </section>
       </div>
    </div>
 
