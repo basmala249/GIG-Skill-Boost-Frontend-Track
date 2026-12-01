@@ -1,0 +1,221 @@
+ /* All File Styling */
+      body{
+         background-color: #E4E6EB;
+      }
+     
+      section{
+         background-color: white;
+      }
+
+      /* Related to Personal Information */
+      #workInfo{
+         font-size: 20px;
+         height: 470px;
+         width: 100%;
+         align-items: center;
+         display: flex;
+         justify-content: space-between;
+         overflow: hidden;
+       }
+       #workDetails{
+          padding-left: 100px;
+       }
+
+       #mePhoto{
+          background-position: center;
+          height: 500px;
+          padding-right: 50px;
+       }
+       h1 > span{
+          color: #FFB400F2;
+
+       }
+
+       
+       #workInfo button {
+          width: 145px;
+          background-color: #FFB400;
+          padding: 16px  32px;
+          border-style: solid;
+          border-radius: 10px;
+          border-color: #FFB400;
+          display: flex;
+          justify-content: space-between;
+       }
+     
+       /* Related To My Services */
+      #myServices{
+         text-align: center;
+         padding: 20px 20px;
+      }
+
+      #servicesDetails{
+         display: flex;
+         flex-wrap: wrap;
+         justify-content: center;
+         gap: 20px;
+         padding-left: 120px;
+         padding-right: 100px;
+      }
+      #servicesDetails > section {
+         height: 200px;
+         width: 300px;
+         padding-top: 40px;
+
+      }
+
+      #myServices p:last-of-type{
+         color:  #767676;
+      }
+
+      a[href="#servicesDetails"]{
+         text-decoration: none;
+         color: #FFB400;
+         font-size: small;
+      }
+
+      /* portofolio */
+
+      #portofolio > p:first-of-type{
+           color:  #767676;
+      } 
+      #template span {
+         position: relative;
+      }
+      .onHover{
+         position: absolute;
+         top: 0;
+         left: 0;
+         background-color: #FFB400;
+         opacity: 0.8;
+         height: 310px;
+         width: 300px;
+         display: none;
+      }
+
+      .onHover p{
+         font-size: 50px ;
+         font-weight: bold;
+      }
+      
+
+      #portofolio{
+         text-align: center;
+      }
+      
+      #template{
+         display: flex;
+         flex-wrap: wrap;
+         justify-content: center;
+         gap: 20px;
+         padding-left: 100px;
+         padding-right: 100px;
+      }
+      #template img{
+         height: 310px;
+         width: 300px;
+         position: relative;
+      }
+
+      #template span:hover .onHover {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      }
+
+
+      /* myPersonalData */
+      
+      #myPersonalData , #contactInfo{
+         display: flex;
+         flex-wrap: wrap;
+         justify-content: center;
+         gap: 20px;
+      }
+      #contactInfo{
+         display: grid;
+         gap: 20px;
+
+      }
+
+      #contactInfo section{
+         text-align: center;
+         width: 310px;
+         height: 190px;
+         border: 1px solid white;
+         border-radius: 10px;
+      }
+
+      #contactInfo p {
+         display: flex;
+         justify-content: space-between;
+         margin: 12px 12px; /* Adds clean vertical spacing between lines */
+      }
+
+      .Icon{
+         width: 30px;
+         border-style: solid;
+         background-color: #FFB400;
+         padding-top: 4px;
+         border-radius: 50px;
+         border-color: #FFB400;
+         margin: 30px 46%;
+      }
+
+      #formValues{
+         width: 550px;
+         height: 570px;
+         margin-top: 41px;
+         border-radius: 5px;
+         padding: 20px;
+      }
+
+      
+
+      #formValues input, #formValues textarea{
+         width: 530px;
+         height: 30px;
+         border-radius: 2px;
+         border-color: #E4E6EB;
+         background-color: #E4E6EB;
+         margin:5px;
+      }
+
+      #formValues input[type="submit"]{
+         background-color: #FFB400;
+         border-style: solid;
+         border-color: #FFB400;
+         width: 120px;
+       }
+
+      #formValues label{
+         
+         margin-top: 10px;
+         color: #767676;
+      }
+
+       #formValues textarea{
+         height: 300px;
+       }
+
+       
+
+
+      /*  Last Images */
+      #websiteImages{
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         max-width: 900px;
+         margin: 40px auto; 
+         padding: 0 20px;
+      }
+
+      /* Related to footer */
+
+       footer{
+         background-color: white;
+         text-align: center;
+         padding-top: 20px;
+         padding-bottom: 20px;
+       }
