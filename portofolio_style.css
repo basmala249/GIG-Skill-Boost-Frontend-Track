@@ -1,6 +1,6 @@
  /* All File Styling */
       body{
-         background-color: #E4E6EB;
+         background-color: #efefef;
          font-family: 'Inter', 'Poppins', Arial, sans-serif;
       }
      
@@ -177,13 +177,17 @@
          height: 300px;
        }
 
+      .ContactBody {
+         width: 30%;          /* Matches .formDetails (e.g. 60% form + 32% contact) */
+      }
       #contactInfo {
          display: flex;
          flex-direction: column;
          flex-wrap: wrap;
          justify-content: center;
          gap: 20px;
-         width: 50%;
+         width: 100%;
+         margin-top: 45px;
       }
      
 
@@ -241,8 +245,9 @@
             box-sizing: border-box;
          }
          #workDetails{
-            font-size: 20px;
+            font-size: 15px;
             width: 100%;
+            padding-left: 0%;
             display: flex;
             flex-direction: column;
             align-self: flex-start;
@@ -274,7 +279,7 @@
          /* potyofolio */
        
          #template span{
-            width: 48%;
+            width: 47%;
             min-width: 150px;
          }
          #template{
@@ -293,9 +298,11 @@
           .formDetails,
            #contactInfo {
                width: 100%;
+               
            }
           #formValues{
              width: 100%;
+             box-sizing: border-box;
           }
            #formValues textarea{
                height: 150px;
@@ -305,14 +312,26 @@
            }  
 
            /* Contact Info */
-           #contactInfo{
-              
-
+           .ContactBody{
+            width: 100%;
            }
-            #contactInfo section{
-               flex-direction: row;
-               width: 30%;
-            }
+           #contactInfo{
+             width: 100%;
+           }
+
+           #websiteImages {
+             margin-top: 20px;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+           }
+           #websiteImages span{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40%;
+           }
+            
       }
 
       @media (min-width : 768px) and (max-width : 1023){
