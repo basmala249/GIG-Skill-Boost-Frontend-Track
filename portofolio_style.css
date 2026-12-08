@@ -43,7 +43,7 @@
           background-color: #FFB400;
           padding: 3%  3%;
           border-style: solid;
-          width: 18%;
+          width: 21%;
           border-radius: 3px;
           border-color: #FFB400;
           display: flex;
@@ -118,10 +118,10 @@
          gap: 20px;
       }
       #template img{
-         height: 310px;
          width: 100%;
          position: relative;
-         
+         aspect-ratio: 1 / 1;   /* Forces height to always equal width (a clean square) */
+         height: auto;          /* Overrides the fixed 310px height so it shrinks proportionally */
       }
 
       #template span:hover .onHover {
@@ -136,11 +136,13 @@
       #myPersonalData{
          display: flex;
          flex-wrap: wrap;
+         justify-content: center;
+         align-items: center;
          gap: 20px;
          
       }
       .formDetails {
-          width: 65%; 
+          width: 60%; 
       }
 
       #formValues{
@@ -276,7 +278,7 @@
             width: 100%;
             justify-content: center;
          }
-         /* potyofolio */
+         /* portofolio */
        
          #template span{
             width: 47%;
@@ -286,7 +288,9 @@
             justify-content: flex-start;
             align-items: center;
             width: 100%;
+            gap: 12px 0;
          }
+        
 
 
          /* form */
@@ -334,7 +338,69 @@
             
       }
 
-      @media (min-width : 768px) and (max-width : 1023){
+      /* Tablet Media part */
 
+      @media (min-width : 768px) and (max-width : 1023px){
+          #workDetails button{
+            max-width: 155px;
+            min-width: 150px;
+            align-self: center;
+            padding: 14px 28px;
+            justify-content: center;
+            gap: 12px;
+         }
+
+         #servicesDetails {
+            width: 100%;
+           
+         }
+         #servicesDetails section {
+            width: 40%;
+            justify-content: center;
+         }
+
+
+
+         /* form */
+          #myPersonalData {
+            flex-direction: column;
+            align-items: center;
+            width: 90%;
+          }
+          .formDetails,
+           .ContactBody {
+               margin: 25px;
+               justify-content: center;
+               align-items: center;
+               width: 100%;
+               
+           }
+          #formValues{
+             width: 100%;
+             box-sizing: border-box;
+          }
+          #formValues input{
+            height: 30px;
+          }
+           #formValues textarea{
+               height: 300px;
+           }
+           #formValues input[type="submit"]{
+              width: 30%;
+           }  
+
+           /* Contact Info */
+           .ContactBody{
+            width: 100%;
+           }
+           #contactInfo{
+               flex-direction: row;
+               flex-wrap: wrap;
+               justify-content: flex-start;
+           }
+           #contactInfo section{
+             width: 47%;
+             border-radius: 2px;
+           }
       }
       
